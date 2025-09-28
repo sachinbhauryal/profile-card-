@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;padding: 0;
+    font-family:  "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f4f4;
+
+}
+.profile-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    box-shadow: 0 5px 10px rgba(0 0 0);
+    max-width: 350px;
+    width: 100%;
+ border-radius: 24px;
+  position: relative;
+  margin-top: 20px;
+}
+.profile-card::before{
+    position: absolute;
+    background-color:rgb(145, 227, 227);
+    width: 100%;
+    height: 34%;
+    top: 0px;
+    left: 0px;
+    content: "";
+    border-radius: 24px 24px 0px 0px;
+}
+.image{
+position: relative;
+height: 150px;
+width: 150px;
+border-radius: 50%;
+background-color: rgb(29, 149, 209);
+padding: 5px;
+margin-bottom: 10px;
+}
+.image .profile-img{
+height: 140px;
+width: 140px;
+object-fit: cover;
+border-radius: 50%;
+border: 3px solid white;
+}
+.text-data{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.text-data .name{
+    font-weight: 700;
+    font-size: 20px;
+}
+.text-data .job{
+    font-weight: 400;
+    font-size: 17px;
+}
+.media-button{
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 7px;
+}
+.media-button .data{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    justify-content: center;
+    color: white;
+    background-color: red;
+    margin: 4px;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    font-size: 15px;
+
+}
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+}
+.button{
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    background-color: #4070f4;
+    border: none;
+    border-radius: 30px;
+    padding: 8px 13px ;
+    margin: 0px 9px  ;
+    cursor: pointer;
+transition: all 0.4s ease;
+}
+.button:hover{
+    background-color:#0e4bf1 ;
+}
+.anlytics{
+    display: flex;
+    align-items: center;
+    margin-top: 14px;
+}
+.anlytics .intrest{
+    display: flex;
+    align-items: center;
+      color: #333;
+      padding: 3px 13px;
+      border-right: 2px solid #666262;
+      margin-bottom: 20px;
+}
+.intrest:last-child{
+    border-right: none;
+}
+.intrest i{
+    font-size: 18px;
+    margin-right: 6px;
+}
